@@ -14,7 +14,7 @@ I have an old project in [language or platform] that no longer runs. Help me cho
 
 **A good result:** a tiny working stub on the new platform before any big porting starts, and a clear pause for your decision.
 
-Or play the result: [the Legend of the Greasepole, in your browser](https://robburke.net/gptest/).
+Or play the result: [the Legend of the Greasepole, in your browser](https://robburke.net/greasepole/play/).
 
 ## Rebuild an old website
 
